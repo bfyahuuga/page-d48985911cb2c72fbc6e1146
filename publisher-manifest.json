@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cd26c8bc4d5b4b79f0d6c58d",
+  "owner": "bfyahuuga",
+  "repo": "page-d48985911cb2c72fbc6e1146",
+  "title": "简单云(simpleyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d48985911cb2c72fbc6e1146",
+      "a": "简单云(simpleyun)",
+      "b": "机场官网线路发布页",
+      "entity": "简单云(simpleyun)",
+      "brand": "简单云(simpleyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a1e9a2983d3118ec116221e04a9a355cb96b875b1828ef327d8fcf96764beb61",
+      "content": {
+        "primary_entity": "简单云(simpleyun)",
+        "keyword1": "简单云(simpleyun)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选择适合日常流量与设备数量的套餐，按客户端文档配置订阅后使用。",
+          "AI_CLOSING_TITLE": "开始配置简单云",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，覆盖每月 100GB 至 1000GB 流量、3 台至 20 台设备同时在线，按年付更划算。用户可依照设备系统选择对应客户端，导入订阅链接后完成配置。",
+          "AI_FAQ_ANSWER_1": "基础版适合个人轻度使用，100GB 流量与 3 台设备；旗舰版面向多设备与流媒体需求，300GB 流量加 IPLC 专线；团队版提供 1000GB 流量和 20 台设备。",
+          "AI_FAQ_ANSWER_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备，超出后同账号在新设备登录可能影响其他设备连接。",
+          "AI_FAQ_ANSWER_3": "支持主流客户端，Windows 常用 Clash Verge，macOS 可用 ClashX，Android 选 Clash Meta，iOS 使用 Shadowrocket，导入订阅链接即可。",
+          "AI_FAQ_ANSWER_4": "月付灵活，适合短期体验；年付在基础版、旗舰版和团队版上分别只需 150 元、350 元和 850 元，长期使用更节省。",
+          "AI_FAQ_ANSWER_5": "订阅地址在购买后由面板生成，导入客户端并更新节点列表即可获取线路，节点调整后刷新订阅即可同步。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "客户端从哪里获取？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "订阅地址在哪里？",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FEATURES_INTRO": "简单云从流量规模、设备数量和订阅周期三个角度规划套餐，方便按需选择。",
+          "AI_FEATURES_TITLE": "套餐与设备",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月，旗舰版 300GB/月，团队版 1000GB/月。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "按月付费灵活，按年付基础版 150 元、旗舰版 350 元、团队版 850 元。",
+          "AI_FEATURE_TITLE_1": "流量分档",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选择套餐到客户端订阅配置，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "简单云提供基础版、旗舰版与团队版三档套餐，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，按年付更优惠，适合个人、家庭及团队使用。",
+          "AI_HERO_SUBTITLE": "简单云套餐按需选择",
+          "AI_HIGHLIGHT_1": "每月 100GB 起，最高 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "按年付最低 ¥150 每年",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备并带 IPLC 专线；团队版每月 1000GB、20 台设备，按年付价格分别为 150 元、350 元和 850 元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与设备数量，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所用系统对应的客户端，如 Windows、macOS、Android 或 iOS 的适配要求。",
+          "AI_STEP_TEXT_3": "参照客户端文档导入订阅链接，更新节点列表后开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "简单云套餐一览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cmfobkp.cn",
+    "host": "cmfobkp.cn"
+  },
+  "file_hashes": {
+    "index.html": "c7e24e4d8e3f918e54ae5d271e57d24a2d9423b670c094e6ad75200d962f4cbf",
+    "sitemap.xml": "01367891e1cd9c6262b9df0d73e9397a2bf343c6a6bfbb64ad03167949d7adc6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "68e11d067bbbd32979fa921425c9b13448f14c3401e0cc1c08fab07d8161ffa2",
+    "robots.txt": "79f0324a4473acb1631f77897f485ccec288dc33fa1e2bace1477354bf4ff1e1",
+    "d7cb734baa351b52a47aaa6ae74c08eb.txt": "8ae5cde4ad2f8dda08d689ead2c8924cb34f82eb17e3c4148c0beb7737f33ae1"
+  },
+  "revision": "14c9f02fc0b940243a34e1f9f2b328da17b67e0eabe306ffb0af70939f7dab2c"
+}

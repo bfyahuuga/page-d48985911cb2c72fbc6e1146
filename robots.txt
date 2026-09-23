@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cmfobkp.cn/sitemap.xml
